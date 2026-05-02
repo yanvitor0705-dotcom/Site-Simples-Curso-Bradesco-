@@ -1,0 +1,65 @@
+body {
+    font-family: monospace;
+}
+
+ul {
+    font-family: Helvetica;
+}
+
+li {
+    list-style: circle;
+}
+
+.list {
+    list-style: square;
+}
+
+.light-theme {
+    --bg: var(--green);
+    --fontcolor: var(--black);
+    --btnBg: var(--black);
+    --btnFontColor: var(--white);
+}
+
+.dark-theme {
+    --bg: var(--black);
+    --fontcolor: var(--green);
+    --btnBg: var(--white);
+    --btnFontColor: var(--black);
+}
+
+:root {
+    --green : #00FF00;
+    --white : white;
+    --black : black;
+}
+
+* {
+    font-family: helvetica;
+    color: var(--fontcolor);
+}
+
+body {
+    background: var(--bg)
+}
+
+.btn {
+    background-color: var(--btnBg);
+    color: var(--btnFontColor);
+    position: absolute;
+    top: 20px;
+    left: 250px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+}
+
+.btn:focus {
+    outline-style: none;
+}
+
+.btn:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
